@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>造天万界地图</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" aria-label="地图目录">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <div>
+          <h1>造天万界</h1>
+          <p>主骨架地图目录</p>
+        </div>
+      </div>
+      <div class="tree-tools">
+        <button id="homeButton" class="tool-button" type="button">总图</button>
+        <button id="expandButton" class="tool-button" type="button">展开</button>
+      </div>
+      <nav id="tree" class="tree" aria-label="世界层级树"></nav>
+    </aside>
+
+    <main class="stage">
+      <header class="topbar">
+        <div>
+          <div id="breadcrumbs" class="breadcrumbs"></div>
+          <h2 id="currentTitle">造天万界</h2>
+        </div>
+        <div id="mapStatus" class="map-status"></div>
+      </header>
+
+      <section class="map-shell" aria-label="地图视图">
+        <div id="mapFrame" class="map-frame">
+          <img id="mapImage" class="map-image" alt="" />
+          <div id="hotspots" class="hotspots" aria-label="可点击地图节点"></div>
+        </div>
+      </section>
+
+      <section class="info-panel" aria-label="节点信息">
+        <div>
+          <span class="eyebrow">当前层级</span>
+          <h3 id="nodeName">造天万界</h3>
+          <p id="nodeDescription"></p>
+        </div>
+        <div>
+          <span class="eyebrow">子节点</span>
+          <div id="childrenList" class="children-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
